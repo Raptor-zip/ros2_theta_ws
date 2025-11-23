@@ -1,0 +1,3 @@
+[submodule "src/stella_vslam_ros"]
+	path = src/stella_vslam_ros
+	url = https://github.com/stella-cv/stella_vslam_ros.git
