@@ -1,3 +1,6 @@
 [submodule "src/stella_vslam_ros"]
 	path = src/stella_vslam_ros
 	url = https://github.com/stella-cv/stella_vslam_ros.git
+[submodule "src/theta_driver"]
+	path = src/theta_driver
+	url = https://github.com/stella-cv/theta_driver.git
