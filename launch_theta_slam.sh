@@ -18,8 +18,8 @@ gnome-terminal -- bash -c "source /opt/ros/humble/setup.bash; \
   source install/setup.bash; \
   ros2 run stella_vslam_ros run_slam \
     --ros-args \
-    --params-file src/stella_vslam_ros/config/theta/ros_params.yaml \
-    -p config_path:=src/stella_vslam_ros/config/theta/ricoh_theta_z1.yaml \
+    --params-file config/theta/ros_params.yaml \
+    -p config_path:=config/theta/ricoh_theta_z1.yaml \
     --remap /camera/image_raw:=/image_raw; \
   exec bash"
 

@@ -1,0 +1,17 @@
+run_slam:
+  ros__parameters:
+    # TF frames
+    odom_frame: "odom"
+    map_frame: "map"
+    robot_base_frame: "base_link"
+    camera_frame: "camera_link"
+
+    # Publish TF transforms
+    publish_tf: true
+
+    # Transform tolerance (seconds)
+    transform_tolerance: 0.5
+
+    # Camera topic (remapped to theta_driver's topic)
+    # Use /image_raw for theta_driver default topic
+    # Or /theta_driver/image_raw if namespace is used

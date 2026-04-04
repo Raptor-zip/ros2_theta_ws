@@ -1,0 +1,58 @@
+#==============#
+# Camera Model #
+#==============#
+
+Camera:
+  name: "RICOH THETA Z1"
+  setup: "monocular"
+  model: "equirectangular"
+
+  fps: 30.0
+  cols: 1920
+  rows: 960
+  color_order: "RGB"
+
+#===============#
+# ORB Parameters
+#===============#
+
+Feature:
+  max_num_keypoints: 2000
+  scale_factor: 1.2
+  num_levels: 8
+  ini_fast_threshold: 20
+  min_fast_threshold: 7
+
+#===========================#
+# Tracking Module Parameters
+#===========================#
+
+# If the number of tracked features is less than this threshold,
+# relocalization will be performed.
+Tracking:
+  min_num_obs_threshold: 100
+
+#==========================#
+# Mapping Module Parameters
+#==========================#
+
+Mapping:
+  baseline_dist_thr: 0.1
+  # Number of keyframes to trigger local bundle adjustment
+  num_covisibilities_for_local_BA: 10
+
+#============================#
+# PangolinViewer Parameters  #
+#============================#
+
+Viewer:
+  keyframe_size: 0.07
+  keyframe_line_width: 1
+  graph_line_width: 1
+  point_size: 2
+  camera_size: 0.08
+  camera_line_width: 3
+  viewpoint_x: 0
+  viewpoint_y: -0.7
+  viewpoint_z: -1.8
+  viewpoint_f: 500
